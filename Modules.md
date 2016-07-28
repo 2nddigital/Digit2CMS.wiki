@@ -1,5 +1,3 @@
-# Modules
-
 Modules are the building blocks of a website. Every module directory contains a `module.json` file.
 This file contains all information needed for the system to load and render the module.
 
